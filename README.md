@@ -1,10 +1,19 @@
 # Maschine++
 
-**What would you put under the pads if you could change how your MK3 works?**
+[![Maschine MK3 audiovisual instrument](media/badges/mk3.svg)](#inside-the-prototype)
+[![macOS 14 or newer on Apple Silicon](media/badges/mac.svg)](ROADMAP.md#priority-review)
+[![Stage: working prototype](media/badges/stage.svg)](ROADMAP.md)
+[![Rust tests: 155 passed, 10 ignored](media/badges/rust.svg)](CHECKS.md#rust)
+[![MK3: 120 simulated display pairs verified](media/badges/panels.svg)](CHECKS.md#mk3-displays)
+[![Preview checks passed locally](media/badges/preview.svg)](CHECKS.md#preview-ci)
 
-[![Maschine++ on macOS. The left MK3 display plots the stereo signal. The right draws a moving 3D figure. Watch the 24-second demo.](media/cover.jpg)](media/demo.mp4)
+**Make music in ChatGPT. Play it on your Maschine MK3.**
 
-[Watch the demo with sound · 24 s](media/demo.mp4) · [Read the scene guide](DEMO.md) · [Roadmap](ROADMAP.md) · [How to contribute](CONTRIBUTING.md) · [Nederlands](NEDERLANDS.md)
+[![Maschine++ on macOS. The left MK3 display plots the stereo signal. The right draws a moving 3D figure. Watch the 32-second demo.](media/cover.jpg)](media/demo.mp4)
+
+[Watch the demo with sound · 32 s](media/demo.mp4) · [Read the scene guide](DEMO.md) · [Roadmap](ROADMAP.md) · [How to contribute](CONTRIBUTING.md) · [Nederlands](NEDERLANDS.md)
+
+At **00:04** you hear *Glass Orbit*, an eight-second groove I made with Sound in ChatGPT. Follow that same WAV from the Maschine++ arranger to the loop controls on the MK3. [See the prompt and the controls](DEMO.md#from-chatgpt-to-the-mk3).
 
 I started by drawing sound on an oscilloscope. Then I wanted to play the drawing. Now I can pick an opening record on a pad, hand the mix to DJ Jev, take the decks back and sing through a vocoder, all from the same controller.
 
@@ -16,6 +25,7 @@ I started by drawing sound on an oscilloscope. Then I wanted to play the drawing
 
 | On the MK3 | What happens |
 | --- | --- |
+| Music from ChatGPT | Open a downloaded WAV in the arranger, play it and loop a section. Your own recordings work too. |
 | Perform | One screen plots left against right. The other animates a sculpture driven by the performance. |
 | Platenbak & DJ Jev | Browse covers, fill up to four pads and tap the opener. Jev chooses what comes next. |
 | Decks | Work two decks by hand, change tempo and move the mix between them. |
@@ -26,4 +36,4 @@ The current build runs on Apple Silicon Macs with macOS 14 or later and a Maschi
 
 **First in line for review** are bug fixes, small quality-of-life changes, translations and concrete steps towards Windows and Linux. A good idea can also take a different direction. See [how separate forks work](CONTRIBUTING.md#separate-forks).
 
-An independent project by **Andy Arijs** in Ninove, Belgium. Unaffiliated with Native Instruments.
+An independent project by **Andy Arijs** in Ninove, Belgium. Unaffiliated with Native Instruments or OpenAI.

@@ -1,0 +1,71 @@
+name: Preview CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check preview files and links
+        shell: ruby {0}
+        run: |
+          files = IO.popen(%w[git ls-files -z], &:read).split("\0")
+          abort "Cannot read Git index" unless $?.success? && files.include?('README.md')
+          ignored = IO.popen(%w[git ls-files -ci --exclude-standard], &:read)
+          abort "Unexpected files in the preview" unless $?.success? && ignored.empty?
+          files.each do |path|
+            abort "Invalid file: #{path}" unless File.file?(path) && !File.symlink?(path)
+          end
+
+          files.grep(/\.md$/).each do |page|
+            File.read(page).scan(/\]\(([^)]+)\)/).flatten.each do |link|
+              next if link.match?(%r{\Ahttps?://})
+              path, anchor = link.split('#', 2)
+              target = path.empty? ? page : File.join(File.dirname(page), path).delete_prefix('./')
+              abort "#{page}: missing #{target}" unless files.include?(target)
+              next unless anchor
+              headings = File.readlines(target).grep(/^#+ /).map do |line|
+                line.sub(/^#+ /, '').strip.downcase.gsub(/[^[:alnum:] _-]/, '').tr(' ', '-')
+              end
+              abort "#{page}: missing ##{anchor}" unless headings.include?(anchor)
+            end
+          end
+      - name: Check community forms
+        shell: ruby {0}
+        run: |
+          require 'yaml'
+          forms = Dir['.github/ISSUE_TEMPLATE/[0-9]*.yml']
+          abort 'Missing contribution forms' unless forms.size >= 5
+          forms.each do |path|
+            form = YAML.safe_load(File.read(path))
+            %w[name description title].each { |key| abort path if form.fetch(key).strip.empty? }
+            fields = form.fetch('body').reject { |item| item['type'] == 'markdown' }
+            ids = fields.map { |field| field.fetch('id') }
+            abort path if ids.uniq != ids || !fields.any? { |f| f.dig('validations', 'required') }
+            fields.each { |f| abort path if f.dig('attributes', 'label').to_s.strip.empty? }
+          end
+      - name: Check badges and reviewed media
+        shell: ruby {0}
+        run: |
+          require 'digest'
+          %w[mk3 mac stage rust panels preview].each do |badge|
+            svg = File.read("media/badges/#{badge}.svg")
+            abort "Invalid badge: #{badge}" unless svg.include?('<svg ') && svg.include?('<title>') && svg.strip.end_with?('</svg>')
+          end
+          # Update these fingerprints only after reviewing a replacement for publication.
+          {
+            'media/cover.jpg' => 'e21fc889467dcbfaa17b5d19df7c38b139e3631d52ce596a38f98c1efd13e58b',
+            'media/demo.mp4' => 'e937aefce14d702fb45beffe9da8e0456120a4cca38f622f24b96442c5478e3a'
+          }.each do |path, expected|
+            abort "Check new media: #{path}" unless Digest::SHA256.file(path).hexdigest == expected
+          end

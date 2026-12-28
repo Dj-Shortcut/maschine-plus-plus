@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="24" viewBox="0 0 140 24" role="img" aria-label="Preview checks passed locally">
+  <title>Preview checks passed locally</title>
+  <path fill="#252739" d="M5 0H68v24H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5Z"/>
+  <path fill="#78ebbe" d="M68 0h67a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H68Z"/>
+  <path transform="translate(7 4)" d="M8 1.5l6 2v4q0 4-6 7-6-3-6-7v-4zM5 7.5l2 2 4-4" fill="none" stroke="#78ebbe" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">
+    <text x="44" y="16" fill="#ffffff">checks</text>
+    <text x="104" y="16" fill="#141724">local pass</text>
+  </g>
+</svg>

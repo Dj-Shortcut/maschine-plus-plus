@@ -22,3 +22,15 @@
 !/.github/ISSUE_TEMPLATE/03-port.yml
 !/.github/ISSUE_TEMPLATE/04-quality-of-life.yml
 !/.github/ISSUE_TEMPLATE/05-idea.yml
+!/CHECKS.md
+!/media/badges/
+/media/badges/*
+!/media/badges/mk3.svg
+!/media/badges/mac.svg
+!/media/badges/stage.svg
+!/media/badges/rust.svg
+!/media/badges/panels.svg
+!/media/badges/preview.svg
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/preview.yml

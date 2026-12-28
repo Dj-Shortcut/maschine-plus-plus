@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="24" viewBox="0 0 142 24" role="img" aria-label="MK3: 120 simulated display pairs verified">
+  <title>MK3: 120 simulated display pairs verified</title>
+  <path fill="#252739" d="M5 0H56v24H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5Z"/>
+  <path fill="#cba9ff" d="M56 0h81a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H56Z"/>
+  <path transform="translate(7 4)" d="M1 3.5h6v9H1zM9 3.5h6v9H9z" fill="none" stroke="#cba9ff" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">
+    <text x="38" y="16" fill="#ffffff">MK3</text>
+    <text x="99" y="16" fill="#141724">120 renders</text>
+  </g>
+</svg>

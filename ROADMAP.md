@@ -20,6 +20,7 @@ Small, tested changes in these areas can go straight to a merge decision. Window
 
 ## Questions for musicians
 
+- **From ChatGPT to the MK3** · You’ve just generated a track. Would you keep the whole take, loop four bars or put different versions on the pads? Which gesture would you want first?
 - **DJ Jev** · When an incoming track has a pickup before beat one, how would you want to preview and correct the entry?
 - **Live voice** · What would you like to change with one hand while the other holds a microphone?
 - **Arranger** · Which edit still makes you reach for the mouse?

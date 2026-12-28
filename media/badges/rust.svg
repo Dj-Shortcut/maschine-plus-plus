@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="24" viewBox="0 0 135 24" role="img" aria-label="Rust tests: 155 passed, 10 ignored">
+  <title>Rust tests: 155 passed, 10 ignored</title>
+  <path fill="#252739" d="M5 0H57v24H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5Z"/>
+  <path fill="#78ebbe" d="M57 0h73a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H57Z"/>
+  <path transform="translate(7 4)" d="M2 8l4 4 8-9" fill="none" stroke="#78ebbe" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">
+    <text x="38.5" y="16" fill="#ffffff">Rust</text>
+    <text x="96" y="16" fill="#141724">155 passed</text>
+  </g>
+</svg>

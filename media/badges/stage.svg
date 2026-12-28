@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="24" viewBox="0 0 135 24" role="img" aria-label="Stage: working prototype">
+  <title>Stage: working prototype</title>
+  <path fill="#252739" d="M5 0H63v24H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5Z"/>
+  <path fill="#ffc588" d="M63 0h67a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H63Z"/>
+  <path transform="translate(7 4)" d="M2 14V2M2 3q3-2 6 0t6 0v7q-3 2-6 0t-6 0" fill="none" stroke="#ffc588" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">
+    <text x="41.5" y="16" fill="#ffffff">stage</text>
+    <text x="99" y="16" fill="#141724">prototype</text>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="133" height="24" viewBox="0 0 133 24" role="img" aria-label="Maschine MK3 audiovisual instrument">
+  <title>Maschine MK3 audiovisual instrument</title>
+  <path fill="#252739" d="M5 0H55v24H5a5 5 0 0 1-5-5V5a5 5 0 0 1 5-5Z"/>
+  <path fill="#75eaf6" d="M55 0h73a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H55Z"/>
+  <path transform="translate(7 4)" d="M1 8h2l2-5 3 10 3-10 2 5h2" fill="none" stroke="#75eaf6" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">
+    <text x="37.5" y="16" fill="#ffffff">MK3</text>
+    <text x="94" y="16" fill="#141724">instrument</text>
+  </g>
+</svg>
