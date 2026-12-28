@@ -1,4 +1,4 @@
-# This repository contains only the public preview and feedback forms.
+# This repository contains only the community preview and feedback forms.
 # Allow individual, reviewed paths. Keep original clips and app work elsewhere.
 /*
 !/.gitignore
@@ -28,9 +28,28 @@
 !/media/badges/mk3.svg
 !/media/badges/mac.svg
 !/media/badges/stage.svg
+!/media/badges/preview.svg
 !/media/badges/rust.svg
 !/media/badges/panels.svg
-!/media/badges/preview.svg
 !/.github/workflows/
 /.github/workflows/*
 !/.github/workflows/preview.yml
+!/docs/
+/docs/*
+!/docs/README.md
+!/docs/ARRANGER.md
+!/docs/DJ.md
+!/docs/PERFORM.md
+!/media/guide/
+/media/guide/*
+!/media/guide/chimera.png
+!/media/guide/decks.png
+!/media/guide/files.png
+!/media/guide/jev.jpg
+!/media/guide/opener.jpg
+!/media/guide/pads.png
+!/media/guide/perform.png
+!/media/guide/settings.png
+!/media/guide/stems.png
+!/media/guide/stereo.png
+!/media/guide/vocoder.png

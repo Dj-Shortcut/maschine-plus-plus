@@ -1,6 +1,6 @@
 # Inside the 32-second demo
 
-[Play or download the video](media/demo.mp4) · [Back to Maschine++](README.md)
+[Play or download the video](media/demo.mp4) · [Illustrated MK3 guide](docs/README.md) · [Back to Maschine++](README.md)
 
 ## From ChatGPT to the MK3
 

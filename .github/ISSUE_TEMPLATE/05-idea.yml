@@ -1,11 +1,12 @@
 name: Suggest a feature or prototype
 description: Describe a musical task and the smallest change that would help.
 title: "[Idea] "
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
       value: |
-        **Tell us what you want to do while playing.** This issue is public. Describe prototypes in words. Leave out media, source code, private files and secrets.
+        **Tell us what you want to do while playing.** This feedback may become public. Describe prototypes in words. Leave out media, source code, private files and secrets.
   - type: textarea
     id: workflow
     attributes:

@@ -1,11 +1,12 @@
 name: Improve a translation
 description: Suggest one better label or offer to review a whole language.
 title: "[Translation] "
+labels: ["translation"]
 body:
   - type: markdown
     attributes:
       value: |
-        **One phrase helps.** This issue is public. Use plain text and leave out media, source code, private files and secrets.
+        **One phrase helps.** This feedback may become public. Use plain text and leave out media, source code, private files and secrets.
   - type: input
     id: language
     attributes:

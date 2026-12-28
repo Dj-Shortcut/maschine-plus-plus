@@ -14,4 +14,8 @@ The instrument is a working audiovisual prototype for Maschine MK3 on Apple Sili
 
 ## Preview CI
 
-The [preview workflow](.github/workflows/preview.yml) checks the files in this repository. It validates documentation links, badges, contribution forms and demo assets. The local badge records a successful run of those checks on the preview. The workflow is configured to run on pushes to main and on pull requests. The private application tests above run separately.
+The [preview workflow](.github/workflows/preview.yml) checks the files in this repository. It validates documentation links, badges, contribution forms and demo assets. The [live badge](https://github.com/Dj-Shortcut/maschine-plus-plus/actions/workflows/preview.yml) follows pushes to main. Pull requests also run the checks. The [first run](https://github.com/Dj-Shortcut/maschine-plus-plus/actions/runs/52262907262) passed. The private application tests above run separately.
+
+![Local preview checks passed](media/badges/preview.svg)
+
+The same checks also ran locally. A missing page, a modified video and an unexpected audio file each triggered a failure in a separate test copy.

@@ -1,11 +1,12 @@
 name: Report a bug
 description: Help us reproduce a problem in the demo or a build you tested.
 title: "[Bug] "
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        **A few lines are enough.** This issue is public. Use plain text and leave out media, source code, logs, personal details and secrets.
+        **A few lines are enough.** This feedback may become public. Use plain text and leave out media, source code, logs, personal details and secrets.
   - type: input
     id: setup
     attributes:

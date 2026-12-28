@@ -1,11 +1,12 @@
 name: Improve quality of life
 description: Help make a familiar action easier, faster or clearer during a set.
 title: "[QoL] "
+labels: ["quality of life"]
 body:
   - type: markdown
     attributes:
       value: |
-        Small fixes get priority. One gesture is enough. This is a public form. Use plain text and leave out media, source code, private files and secrets.
+        Small fixes get priority. One gesture is enough. This feedback may become public. Use plain text and leave out media, source code, private files and secrets.
   - type: textarea
     id: current
     attributes:

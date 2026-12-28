@@ -19,6 +19,7 @@ jobs:
       - name: Check preview files and links
         shell: ruby {0}
         run: |
+          require 'pathname'
           files = IO.popen(%w[git ls-files -z], &:read).split("\0")
           abort "Cannot read Git index" unless $?.success? && files.include?('README.md')
           ignored = IO.popen(%w[git ls-files -ci --exclude-standard], &:read)
@@ -27,11 +28,14 @@ jobs:
             abort "Invalid file: #{path}" unless File.file?(path) && !File.symlink?(path)
           end
 
+          %w[docs/README.md docs/ARRANGER.md docs/DJ.md docs/PERFORM.md].each do |page|
+            abort "Missing guide: #{page}" unless files.include?(page)
+          end
           files.grep(/\.md$/).each do |page|
             File.read(page).scan(/\]\(([^)]+)\)/).flatten.each do |link|
               next if link.match?(%r{\Ahttps?://})
               path, anchor = link.split('#', 2)
-              target = path.empty? ? page : File.join(File.dirname(page), path).delete_prefix('./')
+              target = path.empty? ? page : Pathname.new(File.join(File.dirname(page), path)).cleanpath.to_s
               abort "#{page}: missing #{target}" unless files.include?(target)
               next unless anchor
               headings = File.readlines(target).grep(/^#+ /).map do |line|
@@ -64,6 +68,17 @@ jobs:
           end
           # Update these fingerprints only after reviewing a replacement for publication.
           {
+            'media/guide/chimera.png' => 'dfb43b79865938e8a676509bcac542598de22b7069ccb45043bfd64d9fc5fe92',
+            'media/guide/decks.png' => '2000afeac7294971065c93193d75751f8f42ae7e7228ebfcb82ac23ed003a2eb',
+            'media/guide/files.png' => '0c48532439d8c4e279b255eaea216cda96b21fe2af749e135f998d520f86bc56',
+            'media/guide/jev.jpg' => '4c616e31d5f415b4b559c9d4cb576e9712813c094f098c57a68df7fb8fe68012',
+            'media/guide/opener.jpg' => '29fd15f96c28d0fad7e5639af0be86d090ef39e6e06d8ee4ee28561caa743400',
+            'media/guide/pads.png' => 'bcbd905e9b5e339a3efd75a82a0df9a7e8f730db26834deb6709cbc50be5266c',
+            'media/guide/perform.png' => '715278f25f7764b162bf6f12683179fbfd045b84e00a09f5ea7ef3303561a961',
+            'media/guide/settings.png' => 'ee0726519f61844b3c27ac33ac8bb9fac636f9e3e3016ec6bfacb4609c707b90',
+            'media/guide/stems.png' => '34f08579517f49f002b33e37ac6cd1d3ebab3ec50aed0138fa006274002c66b2',
+            'media/guide/stereo.png' => '4e73529c6b2e42271c21e1f8e6810a48df7a1e05c1c8adc4225074740eb5eec6',
+            'media/guide/vocoder.png' => 'f23c332bd82d21d367d98eddf8d769e34f7ea667e807cf8349c9a2f6df2d7818',
             'media/cover.jpg' => 'e21fc889467dcbfaa17b5d19df7c38b139e3631d52ce596a38f98c1efd13e58b',
             'media/demo.mp4' => 'e937aefce14d702fb45beffe9da8e0456120a4cca38f622f24b96442c5478e3a'
           }.each do |path, expected|

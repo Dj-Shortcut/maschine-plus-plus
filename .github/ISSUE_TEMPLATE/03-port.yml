@@ -1,13 +1,14 @@
 name: Help with a Windows or Linux port
 description: Offer to test on your own hardware or help develop a first prototype.
 title: "[Port] "
+labels: ["platform"]
 body:
   - type: markdown
     attributes:
       value: |
         **Start with one thing you can test.** A proposal here does not grant source access or guarantee a merge. Andy decides which changes to accept.
 
-        This issue is public. Use plain text and leave out media, source code, logs, serial numbers and secrets.
+        This feedback may become public. Use plain text and leave out media, source code, logs, serial numbers and secrets.
   - type: dropdown
     id: platform
     attributes:
