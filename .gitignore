@@ -1,0 +1,24 @@
+# This repository contains only the public preview and feedback forms.
+# Allow individual, reviewed paths. Keep original clips and app work elsewhere.
+/*
+!/.gitignore
+!/README.md
+!/NEDERLANDS.md
+!/DEMO.md
+!/CONTRIBUTING.md
+!/ROADMAP.md
+!/media/
+/media/*
+!/media/cover.jpg
+!/media/demo.mp4
+!/.github/
+/.github/*
+!/.github/PULL_REQUEST_TEMPLATE.md
+!/.github/ISSUE_TEMPLATE/
+/.github/ISSUE_TEMPLATE/*
+!/.github/ISSUE_TEMPLATE/config.yml
+!/.github/ISSUE_TEMPLATE/01-bug.yml
+!/.github/ISSUE_TEMPLATE/02-translation.yml
+!/.github/ISSUE_TEMPLATE/03-port.yml
+!/.github/ISSUE_TEMPLATE/04-quality-of-life.yml
+!/.github/ISSUE_TEMPLATE/05-idea.yml

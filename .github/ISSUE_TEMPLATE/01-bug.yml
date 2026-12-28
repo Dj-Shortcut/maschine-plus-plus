@@ -1,0 +1,28 @@
+name: Report a bug
+description: Help us reproduce a problem in the demo or a build you tested.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **A few lines are enough.** This issue is public. Use plain text and leave out media, source code, logs, personal details and secrets.
+  - type: input
+    id: setup
+    attributes:
+      label: Where did you see it?
+      placeholder: "Demo at 0:18, or app version, macOS version and controller"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: What happened, and what did you expect?
+      description: Give the shortest set of steps you can repeat. For the demo, describe the moment you spotted.
+      placeholder: "I switched from pads to the mixer. I expected playback to continue, but the sound stopped."
+    validations:
+      required: true
+  - type: input
+    id: retest
+    attributes:
+      label: Can you help check a fix?
+      placeholder: "I can try the same steps on an MK3."

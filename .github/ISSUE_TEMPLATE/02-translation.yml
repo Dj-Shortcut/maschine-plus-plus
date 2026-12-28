@@ -1,0 +1,23 @@
+name: Improve a translation
+description: Suggest one better label or offer to review a whole language.
+title: "[Translation] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **One phrase helps.** This issue is public. Use plain text and leave out media, source code, private files and secrets.
+  - type: input
+    id: language
+    attributes:
+      label: Which language or regional variant?
+      placeholder: "Dutch (Belgium)"
+    validations:
+      required: true
+  - type: textarea
+    id: wording
+    attributes:
+      label: What would you change or review?
+      description: Name the screen or document. For a single phrase, give the current wording and your suggestion.
+      placeholder: "On the MK3 file menu, I’d shorten “Bestand openen” to “Openen” so it fits the display."
+    validations:
+      required: true

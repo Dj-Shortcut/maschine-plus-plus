@@ -1,0 +1,28 @@
+name: Help with a Windows or Linux port
+description: Offer to test on your own hardware or help develop a first prototype.
+title: "[Port] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Start with one thing you can test.** A proposal here does not grant source access or guarantee a merge. Andy decides which changes to accept.
+
+        This issue is public. Use plain text and leave out media, source code, logs, serial numbers and secrets.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Which platform?
+      options:
+        - Windows
+        - Linux
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: experiment
+    attributes:
+      label: What can you try, and on which setup?
+      description: Include your OS version or distribution, any controller you have and how you would check the result.
+      placeholder: "I have Windows 11 and an MK3. I can check whether both displays reconnect after sleep."
+    validations:
+      required: true
